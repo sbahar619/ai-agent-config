@@ -69,7 +69,16 @@ planning and design documents.
   or a mandatory overview that repeats the body.
 - Keep each detailed contract, requirement, or rationale in one authoritative place.
   Link it from consumers; allow brief context needed to understand each document on
-  its own. Use concise bullets and tables for comparable cases, not dense paragraphs.
+  its own. Keep each paragraph or bullet to one idea; introduce context before
+  dependent detail and split changes of concern under descriptive headings.
+- Separate responsibilities, sequence, and decision rationale. Use numbered steps
+  for flows, naming each actor and action; use tables for comparable entries, not prose
+  packed into cells. Short sentences alone do not make mixed concerns readable.
+- Keep requirement-ID/link clusters that interrupt the explanation in a labeled
+  line or compact mapping to the relevant section; preserve precise traceability
+  and keep status evidence beside its claim. Model this structure in templates.
+- Do not impose a page target on saved documents or remove necessary context to
+  satisfy a chat length target. Apply these rules to implementation companions too.
 - Task files lead with the concrete goal; each task explains its problem and outcome
   before execution detail, ideally one sentence each. Do not add a separate Why field
   when Problem already explains the value. Identify benefits requiring later tasks;

@@ -10,6 +10,7 @@ description: Review a document, design, plan, task write-up, or other non-code a
 
 **Evaluate against these dimensions:**
 - Clarity — can the reader identify the outcome, consequential decisions, risks, and open questions quickly? Flag duplicated specifications, repeated summaries, and routine coding instructions. Allow brief context needed to understand a document on its own; preserve essential constraints, failure cases, rationale, and acceptance criteria.
+- Readability — flag paragraphs, bullets, or table cells that mix responsibilities, sequence, rationale, or traceability without a clear connection. Short sentences alone are insufficient. Recommend a concrete split or reading order; keep necessary context and move interrupting ID/link clusters to a labeled line or mapping without losing traceability.
 - Completeness — flag missing obligations, evidence, unresolved decisions, or assumptions. Do not demand optional sections, extra document layers, implementation companions, or a fixed word count merely for template compliance.
 - Correctness — are there factual, logical, or technical errors?
 - Risk — what could go wrong if this is approved or implemented as-is, and how severe?

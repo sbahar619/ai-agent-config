@@ -11,7 +11,9 @@ A goal or path to a plan doc, with optional domain scope.
 - Ask at most 1–2 questions only if scope is unclear
 - Read and inspect as needed, including topic-level architecture for domain work; surface conflicts instead of overriding shared decisions.
 - Draft for review — write the full HLD to the selected path before requesting content approval; show the file link and a brief overview in chat, marking the draft as awaiting review. Keep gate prompts and review commentary outside the file.
-- Reviewability — lead with the outcome, architecture, and consequential choices in plain language; give each important choice a brief reason or tradeoff. Aim for roughly one page, preserving essential constraints, failure cases, and uncertainty. Keep supporting detail only when it affects review; no repeated summary or routine implementation instructions.
+- Reviewability — lead with the outcome and explain the architecture in a logical reading order. Keep essential constraints, failure cases, rationale, and uncertainty; remove repetition and routine implementation instructions, not context needed to understand the design. No page target.
+- Readability — give each section one reader question and each paragraph or bullet one idea. Separate component responsibilities, request flow, and decision rationale; name the actor and its action at each flow step. Short sentences alone do not fix a paragraph that jumps between concerns.
+- Traceability — keep requirement IDs and source links out of the main explanation when they interrupt it; use a separate labeled line or compact mapping to the relevant section. Preserve precise coverage and evidence beside any status claim.
 - Location — save `hld.md` in `docs/plans/<topic>/`, or `docs/plans/<topic>/<domain>/` when the domain is requested or already established; keep shared architecture above phase folders, preserve existing document paths, and show concrete paths in output
 - Requirements — read supplied requirements and `requirements.md` in the selected scope and its topic root when present; explain how the architecture satisfies in-scope requirements by ID and surface conflicts for resolution without changing them. A separate requirements file is not mandatory.
 - References — include a References line linking its delivery plan and, for domain work, applicable topic-level HLD sections; retain relevant requirement links. Use verified relative links for authoritative detail; brief context may repeat when needed to understand the HLD on its own. Omit absent sources without requiring new documents.
@@ -23,7 +25,7 @@ A goal or path to a plan doc, with optional domain scope.
 - Updates — inspect the target and relevant topic references to identify affected documents and sections before revising; change only affected content within the stated scope. Identify follow-up for another document in the chat overview without editing that document.
 - Must not — source code edits, implementation, git mutations, high-level phased goals without architecture detail, or low-level deliverable detail (ordered steps, API contracts, per-phase tests)
 - Authoring — add sections only when they support a decision or prevent a likely misunderstanding: Data model / APIs (concepts and boundaries only), Workflow / Sequence, Rollout stages, Failure modes, Security, Observability
-- Before replying: the linked draft is complete and matches the selected scope; assumptions are stated where info is missing; chat stays within the output template
+- Before replying: split any block that mixes responsibilities, flow, and rationale; the linked draft is complete and matches the selected scope; assumptions are stated where info is missing; chat stays within the output template
 
 **Gates**
 
@@ -54,10 +56,27 @@ Draft ready for review: [hld.md](<resolved path>)
 **References:** <relative links to relevant parent documents and sections>
 
 ## Goal and scope
-<intended outcome, boundaries, and non-goals>
+
+- Outcome: <intended result>
+- Scope: <boundaries and relevant non-goals>
 
 ## Architecture and decisions
-<components and main flow; consequential choices with brief rationale and tradeoffs>
+
+### Components
+
+- <component>: <responsibility and boundary>
+
+### Main flow
+
+1. <actor and action, followed by the handoff or result>
+
+### Decisions
+
+- <choice>: <brief reason and consequential tradeoff>
+
+## Requirements coverage
+
+- <requirement IDs or source links>: <architecture section and how it satisfies them>
 
 <additional sections warranted by the scope>
 
@@ -77,4 +96,5 @@ Draft ready for review: [hld.md](<resolved path>)
 ```
 
 - No preamble, summary wrap-up, or filler unless asked
-- Omit empty sections except `Goal and scope` and `Architecture and decisions`; omit References when no sources apply
+- Repeat component, flow, and decision entries only as needed; use topic-specific headings when clearer, keeping responsibilities, sequence, and rationale distinct
+- Omit empty sections except `Goal and scope` and `Architecture and decisions`; omit References and Requirements coverage when no sources apply

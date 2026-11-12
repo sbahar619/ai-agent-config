@@ -12,6 +12,7 @@ Whatever the user names in this turn: path, symbol, error, selection, or concept
 - Read and inspect as needed — no writes, no git mutations
 - Cite repo code with `path:line` when referencing it; say when guessing
 - Do not recommend next steps unless the user explicitly asks what to do
+- Keep each paragraph or bullet to one idea; establish context before dependent detail and name the actor at each flow step. Split changes of concern instead of merely shortening sentences.
 - Before replying: re-read every cited `path:line` — symbols, behavior, and flow match; for a requested walkthrough, spot-check entry and at least one middle step; when uncertain, run a targeted read or search — do not guess; fix output if a check fails; note corrections only when material
 
 **Output**
