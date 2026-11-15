@@ -63,6 +63,14 @@ planning and design documents.
 
 **Human review**
 
+- Put the goal or answer before source metadata. Place blocking open questions just
+  after the opening, with recommendations beside them; do not repeat them later.
+- Use descriptive headings for consequential decisions, with the choice, reason,
+  and tradeoff together. Group LLD obligations under named contracts and keep
+  their acceptance cases adjacent; keep task problems and outcomes visually distinct
+  from execution metadata and completion criteria.
+- Add linked contents only when navigation needs it. Preserve existing IDs and
+  linked anchors when reformatting; avoid decorative icons and repeated summaries.
 - Make saved documents clear to humans and precise enough for agents to use the
   same specifications. Lead with the outcome and consequential decisions in plain
   language; keep risks and open questions visible. Avoid separate human/agent copies

@@ -8,6 +8,7 @@ User provides a goal, problem, or path to research or requirements.
 
 **Rules**
 
+- Review layout — put the goal or answer before source metadata; place blocking open questions immediately after the opening, keeping each question and recommendation together without repeating them later. Add linked contents only when navigation needs it; preserve existing IDs and linked anchors on updates. Use descriptive headings, not decorative icons or repeated summaries.
 - Ask at most 1–2 questions only if scope is unclear
 - Read and inspect as needed — investigate silently
 - High level — own delivery outcomes, their order, and why each matters; architecture decisions, detailed contracts, tests, and task-level steps belong in design or task documents
@@ -55,11 +56,16 @@ Draft ready for review: [plan.md](<resolved path>)
 ```
 # <topic> delivery plan
 
-**References:** {links to relevant research and requirements sections; omit when none exist}
-
 ## Goal
 
 {one sentence}
+
+**References:** {links to relevant research and requirements sections; omit when none exist}
+
+## Open questions
+
+1. {concrete unresolved question ending in ?}
+   Recommendation: {proposed answer and brief rationale}
 
 ## Requirements
 
@@ -77,11 +83,6 @@ Draft ready for review: [plan.md](<resolved path>)
 ## Assumptions
 
 - {unverified premise affecting scope or sequencing}
-
-## Open questions
-
-1. {concrete unresolved question ending in ?}
-   Recommendation: {proposed answer and brief rationale}
 
 ## Next
 

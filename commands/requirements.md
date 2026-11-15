@@ -8,6 +8,7 @@ A research or requirements document path, pasted findings, or a direct goal with
 
 **Rules**
 
+- Review layout — put the goal or answer before source metadata; place blocking open questions immediately after the opening, keeping each question and recommendation together without repeating them later. Add linked contents only when navigation needs it; preserve existing IDs and linked anchors on updates. Use descriptive headings, not decorative icons or repeated summaries.
 - Read supplied sources and relevant project context; ask numbered clarifying questions when scope or necessary requirements are unclear, and wait for answers before finalizing
 - Inspect existing topic documents first; update an existing requirements file rather than create a competing source of truth
 - Location — `<scope-dir>` is `docs/plans/<topic>`, or `docs/plans/<topic>/<domain>` when the domain is requested or already established; preserve existing document paths and show concrete paths in output
@@ -55,10 +56,16 @@ Draft ready for review: [requirements.md](<resolved path>)
 ```
 # <topic> requirements
 
+## Goal
+
+<intended outcome and included users or behavior, in one sentence>
+
 **Sources:** <relevant research, supplied goal, or explicit user constraints>
 
-## Goal
-<intended outcome and included users or behavior, in one sentence>
+## Open questions
+
+1. <concrete unresolved question ending in ?>
+   Recommendation: <proposed answer and brief rationale>
 
 ## Functional requirements
 
@@ -69,14 +76,12 @@ Draft ready for review: [requirements.md](<resolved path>)
 - NFR01 — <quality or constraint>: <one verifiable obligation>
 
 ## Out of scope
+
 - <explicit exclusion>
 
 ## Assumptions
-- <unverified assumption>
 
-## Open questions
-1. <concrete unresolved question ending in ?>
-   Recommendation: <proposed answer and brief rationale>
+- <unverified assumption>
 ```
 
 - Keep Goal, Functional requirements, and Non-functional requirements; omit other empty sections. If a category has no identified requirements, say so briefly; keep unresolved obligations in Open questions.
@@ -87,5 +92,6 @@ Draft ready for review: [requirements.md](<resolved path>)
 
 ```
 ## Requirements approved
+
 - Path: <resolved requirements path>
 ```

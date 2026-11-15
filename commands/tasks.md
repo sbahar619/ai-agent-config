@@ -13,6 +13,7 @@ Read referenced docs from the repo; treat as the source of truth.
 
 **Rules**
 
+- Review layout — put the goal or answer before source metadata; place blocking open questions immediately after the opening, keeping each question and recommendation together without repeating them later. Add linked contents only when navigation needs it; preserve existing IDs and linked anchors on updates. Use descriptive headings, not decorative icons or repeated summaries.
 - Ask at most 1 question if scope or ordering is unclear; resolve questions requiring user input before requesting approval
 - Read relevant source files to understand current state — identify symbols, call sites, and boundaries before splitting
 - One concern per task — a task should answer one review question; keep the supporting edits needed for that outcome together, including caller updates for a rename, and separate unrelated cleanup
@@ -68,6 +69,8 @@ Draft ready for review: [<task filename>](<resolved path>)
 **Output — file**
 
 ```
+# {topic} tasks
+
 **Goal:** {concrete problem this file's tasks address and intended result — one or two plain-language sentences}
 
 **Delivery phase:** [{plan title}]({relative plan path}) — {number}: {title}
@@ -75,20 +78,26 @@ Draft ready for review: [<task filename>](<resolved path>)
 ## Tasks
 
 ### {task ID} — {plain-language outcome}
-- Problem: {current limitation or prerequisite and why it matters}
-- Outcome: {what will change after this task; identify any intended benefit that requires later tasks}
+
+**Problem:** {current limitation or prerequisite and why it matters}
+
+**Outcome:** {what will change after this task; identify any intended benefit that requires later tasks}
+
 - Depends on: {task ID, or relative link to a task in another file}
 - Files: {paths or glob patterns}
 - Satisfies: [{requirement ID or section name}]({relative path to requirement source}#{anchor})
 - Docs: [{section name}]({relative path to doc}#{anchor})
 - Details: [{task ID} implementation and verification]({relative companion path}#{task-anchor})
-- Done when:
-  - {observable acceptance criterion, including required wiring}
-  - {verification of this task's relevant acceptance cases, linked to exact sections when available}
+
+**Done when:**
+
+- {observable acceptance criterion, including required wiring}
+- {verification of this task's relevant acceptance cases, linked to exact sections when available}
 
 …
 
 ## Coverage notes
+
 - {deliverable reference} — {existing task link, implementation evidence, or reason for proposed/approved deferral}
 ```
 
@@ -109,6 +118,7 @@ Draft ready for review: [<task filename>](<resolved path>)
 
 ```
 ## Tasks approved
+
 - Path: <resolved task file path>
 ```
 

@@ -8,6 +8,7 @@ An architecture document path or supplied architecture description, plus optiona
 
 **Rules**
 
+- Review layout — put the goal or answer before source metadata; place blocking open questions immediately after the opening, keeping each question and recommendation together without repeating them later. Add linked contents only when navigation needs it; preserve existing IDs and linked anchors on updates. Use descriptive headings, not decorative icons or repeated summaries.
 - Ask at most 1–2 questions only if scope is unclear
 - Read the supplied architecture and applicable topic/domain HLDs when present; surface conflicts instead of overriding shared decisions. Sufficient inline architecture does not require a separate HLD file. Inspect further as needed.
 - Draft for review — write the full LLD to the selected path before requesting content approval; show the file link and a brief overview in chat, marking the draft as awaiting review. Keep gate prompts and review commentary outside the file.
@@ -55,34 +56,47 @@ Draft ready for review: [lld.md](<resolved path>)
 ```
 # <topic> contracts
 
-**Delivery phase:** [<plan title>](<relative plan path>) — <number>: <title>
-**Architecture:** <relative links to source sections, or identification of supplied inline architecture>
-**Requirements:** <relative links and IDs when applicable>
-
 ## Goal and scope
+
 <intended outcome and boundaries>
 
+**Delivery phase:** [<plan title>](<relative plan path>) — <number>: <title>
+
+**Architecture:** <relative links to source sections, or identification of supplied inline architecture>
+
+**Requirements:** <relative links and IDs when applicable>
+
+## Open questions
+
+1. <concrete unresolved question ending in ?>
+   Recommendation: <proposed answer and brief rationale>
+
 ## Deliverables
+
 ### <deliverable>
-- Behavior: <observable result>
-- Contract: <one exact obligation; repeat for distinct obligations>
-- Rationale: <brief reason for a non-obvious choice made here, only when needed>
+
+<observable behavior>
+
+#### <deliverable> contract
+
+- <one exact obligation; repeat for distinct obligations>
+
+**Rationale:** <brief reason for a non-obvious choice made here, only when needed>
 
 #### <deliverable> acceptance cases
+
 - <verifiable behavior, failure, or compatibility case for this deliverable>
 
 ## Assumptions
-- <unverified assumption>
 
-## Open questions
-1. <concrete unresolved question ending in ?>
-   Recommendation: <proposed answer and brief rationale>
+- <unverified assumption>
 ```
 
 **After approval:**
 
 ```
 ## LLD approved
+
 - Path: <resolved LLD path>
 ```
 

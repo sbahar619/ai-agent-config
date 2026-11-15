@@ -8,6 +8,7 @@ A goal or path to a plan doc, with optional domain scope.
 
 **Rules**
 
+- Review layout — put the goal or answer before source metadata; place blocking open questions immediately after the opening, keeping each question and recommendation together without repeating them later. Add linked contents only when navigation needs it; preserve existing IDs and linked anchors on updates. Use descriptive headings, not decorative icons or repeated summaries.
 - Ask at most 1–2 questions only if scope is unclear
 - Read and inspect as needed, including topic-level architecture for domain work; surface conflicts instead of overriding shared decisions.
 - Draft for review — write the full HLD to the selected path before requesting content approval; show the file link and a brief overview in chat, marking the draft as awaiting review. Keep gate prompts and review commentary outside the file.
@@ -53,26 +54,36 @@ Draft ready for review: [hld.md](<resolved path>)
 ```
 # <topic> architecture
 
-**References:** <relative links to relevant parent documents and sections>
-
 ## Goal and scope
 
-- Outcome: <intended result>
-- Scope: <boundaries and relevant non-goals>
+<intended outcome and boundaries in a short paragraph>
 
-## Architecture and decisions
+**References:** <relative links to relevant parent documents and sections>
+
+## Open questions
+
+1. <concrete unresolved question ending in ?>
+   Recommendation: <proposed answer and brief rationale>
+
+## Architecture
 
 ### Components
 
-- <component>: <responsibility and boundary>
+| Component | Responsibility | Boundary |
+|-----------|----------------|----------|
+| <component> | <responsibility> | <boundary> |
 
 ### Main flow
 
 1. <actor and action, followed by the handoff or result>
 
-### Decisions
+## Key decisions
 
-- <choice>: <brief reason and consequential tradeoff>
+### <descriptive decision title>
+
+<chosen approach and why it fits>
+
+**Tradeoff:** <consequential cost or limitation>
 
 ## Requirements coverage
 
@@ -81,20 +92,18 @@ Draft ready for review: [hld.md](<resolved path>)
 <additional sections warranted by the scope>
 
 ## Assumptions
-- <unverified assumption>
 
-## Open questions
-1. <concrete unresolved question ending in ?>
-   Recommendation: <proposed answer and brief rationale>
+- <unverified assumption>
 ```
 
 **After approval:**
 
 ```
 ## HLD approved
+
 - Path: <resolved HLD path>
 ```
 
 - No preamble, summary wrap-up, or filler unless asked
 - Repeat component, flow, and decision entries only as needed; use topic-specific headings when clearer, keeping responsibilities, sequence, and rationale distinct
-- Omit empty sections except `Goal and scope` and `Architecture and decisions`; omit References and Requirements coverage when no sources apply
+- Omit empty sections except `Goal and scope` and `Architecture`; omit References and Requirements coverage when no sources apply

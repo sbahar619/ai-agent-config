@@ -8,6 +8,7 @@ A question, idea, or problem.
 
 **Rules**
 
+- Review layout — put the goal or answer before source metadata; place blocking open questions immediately after the opening, keeping each question and recommendation together without repeating them later. Add linked contents only when navigation needs it; preserve existing IDs and linked anchors on updates. Use descriptive headings, not decorative icons or repeated summaries.
 - If scope, codebase context, or constraints are unclear, ask all clarifying questions in one numbered list and wait for answers before proceeding; user may answer by number
 - Read-only — no source edits, git mutations, or implementation
 - Scope — own evidence and gaps relevant to the question, option tradeoffs, and one recommended next step; do not turn findings into agreed requirements, delivery phases, architecture decisions, or detailed contracts
@@ -62,17 +63,17 @@ Want the evidence, or save these findings?
 
 **Baseline:** <inspected branch/revision and relevant working-tree changes>
 
-**Findings:**
+## Findings
 
 1. <decision-relevant finding or alternative, with concise evidence and tradeoff>
 
-**Assumptions and limitations:**
+## Assumptions and limitations
 
 - <unverified premise or evidence gap that affects the conclusion>
 
 **Next:** <one recommended next step>
 
-**Open:**
+## Open
 
 1. <unresolved question ending in ?>
    Recommendation: <proposed answer and brief rationale>
