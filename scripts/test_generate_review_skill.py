@@ -30,6 +30,15 @@ class GenerateReviewSkillTests(unittest.TestCase):
         self.assertNotIn("Want the explanation?", rendered)
         self.assertEqual(rendered.count("Happy with implementation?"), 1)
 
+    def test_embeds_verification_contract_without_standalone_output(self):
+        rendered = generator.render(ROOT)
+        self.assertIn("### verify\n", rendered)
+        self.assertIn("Pass only when success criteria are met, checks succeeded", rendered)
+        self.assertIn("Must not — file edits, fixes, commits, or implementation", rendered)
+        self.assertIn("record the verdict and blocking evidence for the parent workflow", rendered)
+        self.assertNotIn("output matches the template — no extra sections", rendered)
+        self.assertNotIn("Want the check details?", rendered)
+
     def test_rule_changes_propagate_with_optional_frontmatter(self):
         source = (ROOT / "commands/review-clarity.md").read_text()
         rule = "- Preserve the documented public contract"

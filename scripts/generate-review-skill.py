@@ -17,6 +17,7 @@ COMMANDS = (
     "review-test-cases",
     "review-value",
     "implement",
+    "verify",
 )
 
 # Only presentation-dependent clauses need rewriting inside retained rules.
@@ -29,6 +30,10 @@ ADAPTATIONS = {
     "implement": (
         "output matches the completion template",
         "return task results to the parent workflow; its final output and Done gate apply once",
+    ),
+    "verify": (
+        "output matches the template — no extra sections",
+        "record the verdict and blocking evidence for the parent workflow; its final output and Done gate apply once",
     ),
 }
 
@@ -68,7 +73,7 @@ def render_command(path):
     # Fail on a changed structure instead of silently losing review criteria.
     sections = re.split(r"(?m)^(\*\*(?:Input|Rules|Gates|Output)[^\n]*\*\*[^\n]*)$", body)
     headings = sections[1::2]
-    expected = ["Input", "Rules", "Gates", "Output"] if path.stem in ADAPTATIONS else ["Input", "Rules", "Output"]
+    expected = ["Input", "Rules", "Gates", "Output"] if path.stem in ("review-test-cases", "implement") else ["Input", "Rules", "Output"]
     names = [re.match(r"\*\*(Input|Rules|Gates|Output)", heading).group(1) for heading in headings]
     # The test review has two output formats.
     if path.stem == "review-test-cases":
