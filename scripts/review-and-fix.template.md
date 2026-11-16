@@ -23,6 +23,7 @@ A local diff, paths, symbols, or feature; optional requirements and delivery bas
 - Wait for every reviewer to finish before editing. Retry an incomplete review once when recoverable; otherwise record the coverage gap and continue independent work. Incomplete inspection is never a clean result.
 - If the target changes during review, discard affected stale findings and review that scope again before editing. Never overwrite unrelated user changes.
 - Reconcile every finding against current code: merge duplicates, verify evidence and proposed replacements, and resolve conflicting recommendations using requirements and behavior. Track each finding as fixed, rejected with a reason, or unresolved. Do not silently discard findings.
+- Before accepting a clean lens, verify its evidence covers the relevant criteria and applicable project rules, and check claimed exceptions against those rules. Request missing evidence or inspect the gap; an unchanged diff permits reuse of recorded evidence but does not prove prior coverage was complete.
 - Implement every supported, in-scope recommendation, grouping related fixes into concrete tasks with locations, evidence, desired behavior, preserved contracts, and acceptance checks. A speculative finding or an unresolved requirement/tradeoff is not an implementation task. Ask the user only for decisions necessary to resolve such items; continue independent fixes.
 - Use the embedded implement section in the parent, one task at a time. Reviewers remain read-only. The reviewer's no-edits constraint ends at the review boundary and does not prohibit the parent's authorized implementation.
 - Implementation tasks use the command's Direct input. Read linked specifications only when actually supplied or relevant; no plan, task document, or implementation companion must be created to begin a sufficient direct fix.
@@ -38,7 +39,7 @@ A local diff, paths, symbols, or feature; optional requirements and delivery bas
 - These workflow adaptations replace the embedded commands' user-facing clarification, output, and report-gate behavior. They do not replace review criteria, evidence requirements, read-only constraints, project rules, or permission boundaries.
 - Return all findings to the parent in one response, without a summary cap, detail offer, report-approval question, or user interaction. Return missing inputs or conflicting evidence as limitations for the parent to resolve.
 - For each finding include lens, verified path/line, concrete problem, evidence, proposed smallest fix, and behavior/requirement consequences. For duplicate tests name both cases and their shared branch and runtime concern; retain distinctions that justify keeping cases.
-- Return an explicit clean, findings, not-applicable, or incomplete status, with inspected scope and any limitation. Do not label a partially inspected scope clean.
+- Return an explicit clean, findings, not-applicable, or incomplete status, with inspected scope, evidence for relevant criteria and applicable project rules, justified exceptions, and any limitation. Cite concrete locations and checked definitions where relevant, including for clean results; do not label a partially inspected scope clean.
 
 **Gates**
 

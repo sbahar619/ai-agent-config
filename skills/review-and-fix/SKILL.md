@@ -23,6 +23,7 @@ A local diff, paths, symbols, or feature; optional requirements and delivery bas
 - Wait for every reviewer to finish before editing. Retry an incomplete review once when recoverable; otherwise record the coverage gap and continue independent work. Incomplete inspection is never a clean result.
 - If the target changes during review, discard affected stale findings and review that scope again before editing. Never overwrite unrelated user changes.
 - Reconcile every finding against current code: merge duplicates, verify evidence and proposed replacements, and resolve conflicting recommendations using requirements and behavior. Track each finding as fixed, rejected with a reason, or unresolved. Do not silently discard findings.
+- Before accepting a clean lens, verify its evidence covers the relevant criteria and applicable project rules, and check claimed exceptions against those rules. Request missing evidence or inspect the gap; an unchanged diff permits reuse of recorded evidence but does not prove prior coverage was complete.
 - Implement every supported, in-scope recommendation, grouping related fixes into concrete tasks with locations, evidence, desired behavior, preserved contracts, and acceptance checks. A speculative finding or an unresolved requirement/tradeoff is not an implementation task. Ask the user only for decisions necessary to resolve such items; continue independent fixes.
 - Use the embedded implement section in the parent, one task at a time. Reviewers remain read-only. The reviewer's no-edits constraint ends at the review boundary and does not prohibit the parent's authorized implementation.
 - Implementation tasks use the command's Direct input. Read linked specifications only when actually supplied or relevant; no plan, task document, or implementation companion must be created to begin a sufficient direct fix.
@@ -38,7 +39,7 @@ A local diff, paths, symbols, or feature; optional requirements and delivery bas
 - These workflow adaptations replace the embedded commands' user-facing clarification, output, and report-gate behavior. They do not replace review criteria, evidence requirements, read-only constraints, project rules, or permission boundaries.
 - Return all findings to the parent in one response, without a summary cap, detail offer, report-approval question, or user interaction. Return missing inputs or conflicting evidence as limitations for the parent to resolve.
 - For each finding include lens, verified path/line, concrete problem, evidence, proposed smallest fix, and behavior/requirement consequences. For duplicate tests name both cases and their shared branch and runtime concern; retain distinctions that justify keeping cases.
-- Return an explicit clean, findings, not-applicable, or incomplete status, with inspected scope and any limitation. Do not label a partially inspected scope clean.
+- Return an explicit clean, findings, not-applicable, or incomplete status, with inspected scope, evidence for relevant criteria and applicable project rules, justified exceptions, and any limitation. Cite concrete locations and checked definitions where relevant, including for clean results; do not label a partially inspected scope clean.
 
 **Gates**
 
@@ -104,7 +105,7 @@ Review only — identify repeated implementation of the same rule that is worth 
 
 ### review-hardcoding
 
-<!-- Source: commands/review-hardcoding.md; sha256: 16610a59e0b5fdf7b25264f205e7bb18619476608df5851670f0ac09dc1d4e2d -->
+<!-- Source: commands/review-hardcoding.md; sha256: 3fc53900cadb1965cfaafaf50249a06203a3b282e8eea8af3ce56cd103839643 -->
 
 Review only — identify hardcoded values and field names with safer existing constants or typed alternatives. No edits or fixes.
 
@@ -116,10 +117,12 @@ Review only — identify hardcoded values and field names with safer existing co
 - Inspect the supplied scope and minimal surrounding context; for a diff, report findings on changed lines only
 - Read-only — no file writes, Git mutations, or posted comments
 - Check stdlib, installed dependencies, and existing project definitions for constants, enums, or typed objects that express the same meaning
+- Inspect literals in production code and test setup, including protocol values, headers, status codes, and content types; familiar values are not automatically incidental
 - Verify the replacement exists in the version used and preserves behavior, including serialization and omitted fields
 - Recommend a new named constant only when it clarifies a meaningful domain value or centralizes a shared rule; do not extract every literal or make fixed values configurable without a requirement
-- Report only concrete maintenance or correctness benefits; skip incidental literals and unrelated cleanup
-- Before replying: verify each location and replacement; drop speculative findings and state any inspection limits
+- Preserve deliberate literals that independently assert wire contracts or construct malformed inputs, unless an applicable project rule requires otherwise; do not treat test setup as an independent assertion
+- Report concrete maintenance or correctness benefits and violations of applicable project rules; skip literals without such a benefit or violation and unrelated cleanup
+- Before replying: verify each location and replacement; retain inspection evidence for candidate literals, checked definitions, and justified exceptions even when clean; drop speculative findings and state any inspection limits
 
 ### review-redundancy
 

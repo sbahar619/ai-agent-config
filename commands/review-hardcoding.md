@@ -8,10 +8,12 @@ Review only — identify hardcoded values and field names with safer existing co
 - Inspect the supplied scope and minimal surrounding context; for a diff, report findings on changed lines only
 - Read-only — no file writes, Git mutations, or posted comments
 - Check stdlib, installed dependencies, and existing project definitions for constants, enums, or typed objects that express the same meaning
+- Inspect literals in production code and test setup, including protocol values, headers, status codes, and content types; familiar values are not automatically incidental
 - Verify the replacement exists in the version used and preserves behavior, including serialization and omitted fields
 - Recommend a new named constant only when it clarifies a meaningful domain value or centralizes a shared rule; do not extract every literal or make fixed values configurable without a requirement
-- Report only concrete maintenance or correctness benefits; skip incidental literals and unrelated cleanup
-- Before replying: verify each location and replacement; drop speculative findings and state any inspection limits
+- Preserve deliberate literals that independently assert wire contracts or construct malformed inputs, unless an applicable project rule requires otherwise; do not treat test setup as an independent assertion
+- Report concrete maintenance or correctness benefits and violations of applicable project rules; skip literals without such a benefit or violation and unrelated cleanup
+- Before replying: verify each location and replacement; retain inspection evidence for candidate literals, checked definitions, and justified exceptions even when clean; drop speculative findings and state any inspection limits
 
 **Output**
 
