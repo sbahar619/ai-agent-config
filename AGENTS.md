@@ -7,8 +7,7 @@ Edit config only — not application code.
 
 - `rules/` — persistent constraints (`.mdc` + frontmatter)
 - `commands/` — slash-command prompts (one role per command; parent session only)
-- `skills/` — generated workflows; embedded review instructions may run in subagents
-- `scripts/review-and-fix.template.md` — workflow source; regenerate with `python3 scripts/generate-review-skill.py`
+- `skills/` — optional workflows
 
 Browse each directory for what exists today; do not duplicate inventories here.
 
@@ -28,8 +27,8 @@ Every rule, command, and skill should be:
 State explicitly what the artifact does and must not do. Put shared conventions
 in one place (this file or a parent rule), not repeated across files.
 
-Edit generated skills through their template or source commands. Run the generator
-with `--check` to detect stale output; command files are not runtime dependencies.
+Edit generated skills through their template or source commands. Command files are
+not runtime dependencies.
 
 ### Prompt formatting
 

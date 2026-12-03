@@ -45,6 +45,10 @@ sync_skills() {
     rsync -a -- "$repo_dir/skills/" "$1"
 }
 
+remove_retired_skills() {
+    rm -rf -- "$1/review-and-fix"
+}
+
 # --- Codex: commands go to prompts/, rules flatten to AGENTS.md -------------
 
 codex_dir="${CODEX_HOME:-$HOME/.codex}"
@@ -53,8 +57,6 @@ codex_prompts="$codex_dir/prompts"
 generated_agents="$(mktemp)"
 trap 'rm -f -- "$generated_agents"' EXIT
 python3 "$script_dir/generate-agents.py" > "$generated_agents"
-python3 "$script_dir/generate-review-skill.py"
-
 # Only replace files owned by this generator; preserve handwritten instructions.
 check_agents_guard() {
     local dir="$1"
@@ -69,6 +71,7 @@ check_agents_guard() {
 check_agents_guard "$codex_dir"
 
 mkdir -p -- "$codex_prompts" "$codex_dir/skills"
+remove_retired_skills "$codex_dir/skills"
 sync_commands "$codex_prompts/"
 sync_skills "$codex_dir/skills/"
 cp -- "$generated_agents" "$codex_dir/AGENTS.md"
@@ -81,6 +84,7 @@ cursor_dir="${CURSOR_HOME:-$HOME/.cursor}"
 cursor_commands="$cursor_dir/commands"
 
 mkdir -p -- "$cursor_commands" "$cursor_dir/skills"
+remove_retired_skills "$cursor_dir/skills"
 sync_commands "$cursor_commands/"
 sync_skills "$cursor_dir/skills/"
 
@@ -98,6 +102,7 @@ if [[ -n "$remote" ]]; then
         fi
     fi
     mkdir -p -- ~/.codex/prompts ~/.codex/skills ~/.cursor/commands ~/.cursor/skills
+    rm -rf -- ~/.codex/skills/review-and-fix ~/.cursor/skills/review-and-fix
 REMOTE_GUARD
 )"
 
