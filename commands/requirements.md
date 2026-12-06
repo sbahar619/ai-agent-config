@@ -45,11 +45,7 @@ Draft ready for review: [requirements.md](<resolved path>)
 <One short sentence about the outcome or decision needing attention.>
 ```
 
-- Keep chat to the draft links, one short outcome sentence, and the necessary question or existing gate; usually under 60 words. No sectioned recap or rationale unless requested
-- Surface blockers and decision-changing risks immediately; the length target must not hide them
-- Follow-ups answer only the latest request; offer explanation only when no question or gate is already pending
-- Request answers when user input is needed; otherwise show the Requirements gate
-- Do not repeat the full document in chat unless asked
+- Keep chat to the links, one outcome sentence, and the pending question or gate (normally under 60 words). Surface blockers immediately; do not repeat the document unless asked.
 
 **File:**
 

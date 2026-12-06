@@ -43,11 +43,7 @@ Draft ready for review: [hld.md](<resolved path>)
 <One short sentence about the outcome or decision needing attention.>
 ```
 
-- Keep chat to the draft links, one short outcome sentence, and the necessary question or existing gate; usually under 60 words. No sectioned recap or rationale unless requested
-- Surface blockers and decision-changing risks immediately; the length target must not hide them
-- Follow-ups answer only the latest request; offer explanation only when no question or gate is already pending
-- Request answers when user input is needed; otherwise show the HLD gate
-- Do not repeat the full document in chat unless asked
+- Keep chat to the links, one outcome sentence, and the pending question or gate (normally under 60 words). Surface blockers immediately; do not repeat the document unless asked.
 
 **File:**
 
@@ -85,10 +81,6 @@ Draft ready for review: [hld.md](<resolved path>)
 
 **Tradeoff:** <consequential cost or limitation>
 
-## Requirements coverage
-
-- <requirement IDs or source links>: <architecture section and how it satisfies them>
-
 <additional sections warranted by the scope>
 
 ## Assumptions
@@ -106,4 +98,4 @@ Draft ready for review: [hld.md](<resolved path>)
 
 - No preamble, summary wrap-up, or filler unless asked
 - Repeat component, flow, and decision entries only as needed; use topic-specific headings when clearer, keeping responsibilities, sequence, and rationale distinct
-- Omit empty sections except `Goal and scope` and `Architecture`; omit References and Requirements coverage when no sources apply
+- Omit empty sections except `Goal and scope` and `Architecture`; omit References when no sources apply

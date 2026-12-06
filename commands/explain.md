@@ -23,9 +23,8 @@ Whatever the user names in this turn: path, symbol, error, selection, or concept
 Want an example or walkthrough?
 ```
 
-- Default to 2–4 short sentences, usually under 60 words; answer the latest request directly. Follow-ups do not restart the report
-- Render as ordinary Markdown, not a code block. No headings, nested lists, or mandatory explanation fields; use a flat numbered list only for multiple independent issues or choices
-- Do the full analysis internally. Include all decision-changing risks, uncertainty, and blockers immediately, even if this exceeds the length target; offer supporting evidence, examples, and alternatives on request
+- Answer the latest request in 2–4 short sentences (normally under 60 words), as ordinary Markdown. Use a flat numbered list only for independent issues.
+- Analyze fully before replying; surface decision-changing risks, uncertainty, and blockers even when that exceeds the target. Offer supporting evidence or examples on request.
 - End with one useful question: ask for missing input when blocked, otherwise offer explanation. Omit the offer when nothing needs explaining or the user already requested detail
 - When detail is requested, expand only the requested point; use short sentences and flat numbered items, not the full template again
 - The explanation is the requested result; do not add an unsolicited action recommendation
