@@ -182,10 +182,8 @@ planning and design documents.
 - Use relative paths from saved documents and verify that linked files and sections exist.
 - Give requirements stable IDs and observable success criteria; plans and designs
   reference those IDs without duplicating or silently changing the requirements.
-- Tasks use `Satisfies:` to link applicable requirement IDs or sections in existing
-  requirements or plans; `Docs:` links the design. Omit `Satisfies:` when no
-  applicable link exists; do not invent IDs or require a new document. Preserve
-  requirement links when splitting task files.
+- Task files do not repeat requirement or design links. Preserve relevant source
+  links in the surrounding planning artifacts when splitting task files.
 
 **Coverage**
 
