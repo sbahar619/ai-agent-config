@@ -58,10 +58,6 @@ Draft ready for review: [lld.md](<resolved path>)
 
 **Delivery phase:** [<plan title>](<relative plan path>) — <number>: <title>
 
-**Architecture:** <relative links to source sections, or identification of supplied inline architecture>
-
-**Requirements:** <relative links and IDs when applicable>
-
 ## Open questions
 
 1. <concrete unresolved question ending in ?>
@@ -97,5 +93,5 @@ Draft ready for review: [lld.md](<resolved path>)
 ```
 
 - No preamble, summary wrap-up, or filler unless asked
-- Include Delivery phase only for a single selected phase; omit Requirements when none apply
+- Include Delivery phase only for a single selected phase
 - Omit empty sections except `Goal and scope` and `Deliverables`
