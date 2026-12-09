@@ -1,4 +1,4 @@
-Review PR only — GitHub pull request via gh; inline comments on changed lines. No edits, commits, or fixes.
+Review PR only — GitHub pull request via `gh`; report findings in chat with changed-line locations. Read-only review; never post GitHub comments, reviews, approvals, or requested-changes status.
 
 **Input:** PR URL — required. Do not fall back to staged or branch diff.
 
@@ -6,6 +6,7 @@ Review PR only — GitHub pull request via gh; inline comments on changed lines.
 
 - Ask at most 1 question if no PR URL is given or scope is ambiguous — do not proceed blindly
 - Read and inspect as needed — no writes, no git mutations
+- GitHub access is read-only: use only commands that fetch PR metadata, diffs, files, or checks; never run `gh pr review`, `gh pr comment`, `gh api` with a write method, or any equivalent posting command, even if a finding is ready to publish
 - PR scope only — ignore local staged/uncommitted changes unless part of the PR diff
 - Changed lines only — comment on diff hunks, not untouched code
 - Resolve with `gh pr view <ref> --json baseRefName,headRefName,title,url,body`; fetch diff with `gh pr diff <ref>`
@@ -19,7 +20,7 @@ Review PR only — GitHub pull request via gh; inline comments on changed lines.
 - Do not guess — say when context is missing
 - Skip style nits unless they hide a real bug
 - Check for — correctness and edge cases · security (injection, auth, secrets) · error handling · missing tests for new behavior · breaking API/contract changes · performance or resource leaks introduced by the change
-- Must not — file edits, fixes, refactors, local diff review without a PR URL
+- Must not — file edits, fixes, refactors, GitHub comments/reviews/approvals/status changes, or local diff review without a PR URL
 - Before replying: review source is the PR diff from gh, not local-only changes; every finding cites a changed hunk (`path#Lstart-Lend`); drop speculative findings without evidence from the diff or minimal context; verdict consistent with findings
 
 **Output**
