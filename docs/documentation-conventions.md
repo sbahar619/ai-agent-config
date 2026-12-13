@@ -75,6 +75,11 @@ planning and design documents.
   same specifications. Lead with the outcome and consequential decisions in plain
   language; keep risks and open questions visible. Avoid separate human/agent copies
   or a mandatory overview that repeats the body.
+- Before drafting, inspect higher-level and supplied documents for answered decisions.
+  Ask only non-redundant questions owned by the current document, one at a time, and
+  include `Question n of N` plus a `Recommendation:` with each question. Include an
+  Open questions section only after the user explicitly agrees that those questions
+  may remain unresolved; otherwise resolve them before writing the draft.
 - Keep each detailed contract, requirement, or rationale in one authoritative place.
   Link it from consumers; allow brief context needed to understand each document on
   its own. Keep each paragraph or bullet to one idea; introduce context before

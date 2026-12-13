@@ -25,7 +25,7 @@ User provides a goal, problem, or path to research or requirements.
 - Phased — prefer 2–4 phases; 1 when the change is already small; each phase delivers a useful, reviewable outcome after its prerequisites, without relying on a later phase to make that outcome work. Bundle tightly coupled work and separate unrelated concerns; each one line: title — usable outcome + why now.
 - Phase identity — delivery phases are identified by this plan's path, phase number, and title; do not silently renumber phases referenced by other documents. Identify any required remapping in Next.
 - Bias toward the smallest useful next step
-- Open questions — use the question + recommendation format below; if any need user input, wait for answers before asking for approval
+- Open questions — after inspecting supplied research, requirements, and higher-level plans or designs, identify only unresolved decisions owned by this plan; do not ask questions already answered upstream or redundant questions. Ask one question at a time before drafting, label each `Question n of N`, and include a `Recommendation:`. Include an Open questions section only when the user explicitly agrees that the remaining questions may stay open; otherwise resolve them before writing the draft.
 - Must not — implementation file inventories, commands, config snippets, git/PR workflows, diagrams, or validation steps in the plan; document references and concise status-evidence citations are allowed
 - Draft for review — write the full plan to `<scope-dir>/plan.md` before requesting content approval; show the file link and a brief overview in chat, marking the draft as awaiting review. Keep gate prompts and review commentary outside the file.
 - Before replying: the linked draft matches the file template; each phase is one line; count is 1–4; strip implementation instructions, retaining relevant document references and status-evidence citations; chat stays within its overview template
@@ -60,7 +60,7 @@ Draft ready for review: [plan.md](<resolved path>)
 
 ## Open questions
 
-1. {concrete unresolved question ending in ?}
+Question 1 of N: {concrete unresolved question ending in ?}
    Recommendation: {proposed answer and brief rationale}
 
 ## Requirements

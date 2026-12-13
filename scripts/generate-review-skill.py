@@ -15,6 +15,7 @@ COMMANDS = (
     "review-redundancy",
     "review-simplify",
     "review-test-cases",
+    "review-test-coverage",
     "review-value",
     "implement",
     "verify",

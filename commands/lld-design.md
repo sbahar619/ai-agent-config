@@ -23,7 +23,7 @@ An architecture document path or supplied architecture description, plus optiona
 - References — include an Architecture line linking source sections, including applicable topic/domain HLDs; identify inline architecture instead of inventing a link. Retain requirement links and IDs. Keep brief context for independent understanding, but link architectural rationale and upstream obligations instead of restating them; verify relative links without requiring missing parent documents.
 - Document state — approval or saving the LLD does not establish implementation or passing tests
 - Work status — distinguish proposed work from implemented (code evidence at a stated revision or working-tree state), validated (relevant passing checks, scope, and tested state), and merged (confirmed inclusion in a named target branch). Cite evidence beside each claim; mark unsupported claims unverified. Merge evidence does not establish validation.
-- Open questions — use the question + recommendation format below; keep decisions and assumptions separate; if any need user input, wait for answers before asking for approval
+- Open questions — after inspecting the supplied architecture and higher-level documents, identify only unresolved decisions owned by this LLD; do not ask questions already answered upstream or redundant questions. Ask one question at a time before drafting, label each `Question n of N`, and include a `Recommendation:`. Include an Open questions section only when the user explicitly agrees that the remaining questions may stay open; otherwise resolve them before writing the draft.
 - Match repo API names and reconcile patterns
 - Before proposing a new function or type, check the repo and framework/library APIs for existing equivalents; prefer reuse per coding-standards. Cite the relevant existing API or consequential limitation, not an inventory of everything inspected.
 - Must not — source code edits, implementation, git mutations, architecture-only docs (components and flows without deliverable detail), resolving architecture decisions, or work outside the stated scope
@@ -60,7 +60,7 @@ Draft ready for review: [lld.md](<resolved path>)
 
 ## Open questions
 
-1. <concrete unresolved question ending in ?>
+Question 1 of N: <concrete unresolved question ending in ?>
    Recommendation: <proposed answer and brief rationale>
 
 ## Deliverables

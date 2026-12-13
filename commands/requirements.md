@@ -23,7 +23,7 @@ A research or requirements document path, pasted findings, or a direct goal with
 - Record fixed constraints and compatibility boundaries once, in the applicable requirement; preserve mandated technical constraints without inventing architecture choices
 - Keep success criteria at the behavior or outcome level; detailed API contracts, test code, delivery phases, and implementation tasks belong elsewhere
 - Use relative links to existing source documents and sections in the saved file; verify targets and avoid repeating research findings
-- Keep assumptions and open questions separate from requirements; each question ends in `?` with a recommendation and rationale; resolve questions requiring user input before the approval gate
+- Keep assumptions and open questions separate from requirements. After inspecting supplied research and higher-level requirements or designs, identify only unresolved decisions owned by this document; do not ask questions already answered upstream or redundant questions. Ask one question at a time before drafting, label each `Question n of N`, and include a `Recommendation:`. Include an Open questions section only when the user explicitly agrees that the remaining questions may stay open; otherwise resolve them before writing the draft.
 - Approval of research findings is not approval of requirements; writing or approving requirements does not establish implementation or validation
 - Work status — when describing existing behavior, distinguish proposed work from implemented (code evidence at a stated revision or working-tree state), validated (relevant passing checks, scope, and tested state), and merged (confirmed inclusion in a named target branch). Cite evidence beside each claim; mark unsupported claims unverified. Merge evidence does not establish validation.
 - Draft for review — write the full requirements to `<scope-dir>/requirements.md` before requesting content approval; show the file link and a brief overview in chat, marking the draft as awaiting review. Keep gate prompts and review commentary outside the file.
@@ -60,7 +60,7 @@ Draft ready for review: [requirements.md](<resolved path>)
 
 ## Open questions
 
-1. <concrete unresolved question ending in ?>
+Question 1 of N: <concrete unresolved question ending in ?>
    Recommendation: <proposed answer and brief rationale>
 
 ## Functional requirements

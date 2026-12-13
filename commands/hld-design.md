@@ -22,7 +22,7 @@ A goal or path to a plan doc, with optional domain scope.
 - Document state — approval or saving the HLD does not establish implementation or validation
 - Work status — distinguish proposed work from implemented (code evidence at a stated revision or working-tree state), validated (relevant passing checks, scope, and tested state), and merged (confirmed inclusion in a named target branch). Cite evidence beside each claim; mark unsupported claims unverified. Merge evidence does not establish validation.
 - Mermaid only when it clarifies
-- Open questions — use the question + recommendation format below; keep decisions and assumptions separate; if any need user input, wait for answers before asking for approval
+- Open questions — after inspecting higher-level designs and supplied sources, identify only unresolved decisions owned by this HLD; do not ask questions already answered there or redundant questions. Ask one question at a time before drafting, label each `Question n of N`, and include a `Recommendation:`. Include an Open questions section only when the user explicitly agrees that the remaining questions may stay open; otherwise resolve them before writing the draft.
 - Updates — inspect the target and relevant topic references to identify affected documents and sections before revising; change only affected content within the stated scope. Identify follow-up for another document in the chat overview without editing that document.
 - Must not — source code edits, implementation, git mutations, high-level phased goals without architecture detail, or low-level deliverable detail (ordered steps, API contracts, per-phase tests)
 - Authoring — add sections only when they support a decision or prevent a likely misunderstanding: Data model / APIs (concepts and boundaries only), Workflow / Sequence, Rollout stages, Failure modes, Security, Observability
@@ -54,12 +54,12 @@ Draft ready for review: [hld.md](<resolved path>)
 
 <intended outcome and boundaries in a short paragraph>
 
-**References:** <relative links to relevant parent documents and sections>
-
 ## Open questions
 
-1. <concrete unresolved question ending in ?>
+Question 1 of N: <concrete unresolved question ending in ?>
    Recommendation: <proposed answer and brief rationale>
+
+**References:** <relative links to relevant parent documents and sections>
 
 ## Architecture
 
@@ -79,7 +79,7 @@ Draft ready for review: [hld.md](<resolved path>)
 
 <chosen approach and why it fits>
 
-**Tradeoff:** <consequential cost or limitation>
+**Tradeoff:** <meaningful disadvantage accepted versus a plausible alternative>
 
 <additional sections warranted by the scope>
 
@@ -99,3 +99,5 @@ Draft ready for review: [hld.md](<resolved path>)
 - No preamble, summary wrap-up, or filler unless asked
 - Repeat component, flow, and decision entries only as needed; use topic-specific headings when clearer, keeping responsibilities, sequence, and rationale distinct
 - Omit empty sections except `Goal and scope` and `Architecture`; omit References when no sources apply
+- Omit `Open questions` unless the user explicitly agreed that its listed questions may remain unresolved.
+- Include `Tradeoff` only for a real comparative disadvantage; omit it for ordinary outcomes, rationale, risks, constraints, or benefits.
