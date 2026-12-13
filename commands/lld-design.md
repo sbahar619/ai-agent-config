@@ -28,7 +28,7 @@ An architecture document path or supplied architecture description, plus optiona
 - Before proposing a new function or type, check the repo and framework/library APIs for existing equivalents; prefer reuse per coding-standards. Cite the relevant existing API or consequential limitation, not an inventory of everything inspected.
 - Must not — source code edits, implementation, git mutations, architecture-only docs (components and flows without deliverable detail), resolving architecture decisions, or work outside the stated scope
 - Authoring — each deliverable owns its contracts and acceptance cases under a linkable heading; use exact types, reasons, messages, resource ownership, and compatibility rules only where they constrain behavior. Task IDs, file inventories, ordering, and completion tracking belong in tasks.
-- Before replying: the linked draft is complete and matches the selected scope; assumptions are stated where info is missing; chat stays within the output template
+- Before replying: the linked draft is complete and matches the selected scope; ask the user to verify or clarify missing decision-relevant information; use Assumptions only for unavoidable external premises and Open questions for unresolved items the user agrees may remain open; chat stays within the output template
 
 **Gates**
 
@@ -79,9 +79,9 @@ Question 1 of N: <concrete unresolved question ending in ?>
 
 - <verifiable behavior, failure, or compatibility case for this deliverable>
 
-## Assumptions
+## Assumptions (only when needed)
 
-- <unverified assumption>
+- <consequential external premise that cannot reasonably be verified yet>
 ```
 
 **After approval:**

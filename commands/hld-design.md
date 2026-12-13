@@ -26,7 +26,7 @@ A goal or path to a plan doc, with optional domain scope.
 - Updates — inspect the target and relevant topic references to identify affected documents and sections before revising; change only affected content within the stated scope. Identify follow-up for another document in the chat overview without editing that document.
 - Must not — source code edits, implementation, git mutations, high-level phased goals without architecture detail, or low-level deliverable detail (ordered steps, API contracts, per-phase tests)
 - Authoring — add sections only when they support a decision or prevent a likely misunderstanding: Data model / APIs (concepts and boundaries only), Workflow / Sequence, Rollout stages, Failure modes, Security, Observability
-- Before replying: split any block that mixes responsibilities, flow, and rationale; the linked draft is complete and matches the selected scope; assumptions are stated where info is missing; chat stays within the output template
+- Before replying: split any block that mixes responsibilities, flow, and rationale; the linked draft is complete and matches the selected scope; ask the user to verify or clarify missing decision-relevant information; use Assumptions only for unavoidable external premises and Open questions for unresolved items the user agrees may remain open; chat stays within the output template
 
 **Gates**
 
@@ -83,9 +83,9 @@ Question 1 of N: <concrete unresolved question ending in ?>
 
 <additional sections warranted by the scope>
 
-## Assumptions
+## Assumptions (only when needed)
 
-- <unverified assumption>
+- <consequential external premise that cannot reasonably be verified yet>
 ```
 
 **After approval:**
@@ -99,5 +99,5 @@ Question 1 of N: <concrete unresolved question ending in ?>
 - No preamble, summary wrap-up, or filler unless asked
 - Repeat component, flow, and decision entries only as needed; use topic-specific headings when clearer, keeping responsibilities, sequence, and rationale distinct
 - Omit empty sections except `Goal and scope` and `Architecture`; omit References when no sources apply
-- Omit `Open questions` unless the user explicitly agreed that its listed questions may remain unresolved.
+- Ask the user to verify or clarify decision-relevant gaps before drafting. Omit `Open questions` unless the user explicitly agreed that its listed questions may remain unresolved. Omit `Assumptions` when no unavoidable external premise remains.
 - Include `Tradeoff` only for a real comparative disadvantage; omit it for ordinary outcomes, rationale, risks, constraints, or benefits.

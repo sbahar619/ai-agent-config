@@ -80,6 +80,12 @@ planning and design documents.
   include `Question n of N` plus a `Recommendation:` with each question. Include an
   Open questions section only after the user explicitly agrees that those questions
   may remain unresolved; otherwise resolve them before writing the draft.
+- Do not use Assumptions as a holding area for decisions or missing information. If
+  the user can verify or clarify an item, ask about it before drafting. If it remains
+  unresolved and the user agrees it may stay unresolved, record it under Open
+  questions. Keep an Assumptions section only for consequential external premises
+  that are not user decisions and cannot reasonably be verified yet; omit it when
+  empty.
 - Keep each detailed contract, requirement, or rationale in one authoritative place.
   Link it from consumers; allow brief context needed to understand each document on
   its own. Keep each paragraph or bullet to one idea; introduce context before
@@ -176,7 +182,8 @@ planning and design documents.
 
 **References**
 
-- Cite evidence for research findings; label assumptions explicitly.
+- Cite evidence for research findings; label only unavoidable external premises as
+  assumptions. Treat verifiable or clarifiable inferences as questions until resolved.
 - Reference relevant existing documents and sections instead of duplicating their content.
 - Persist upward links: tasks to covering LLD sections, LLDs to source HLDs,
   HLDs to delivery plans, and plans to research and requirements. Domain HLDs
@@ -266,7 +273,9 @@ planning and design documents.
 
 - Follow the invoking command's approval and save gates; resolve questions requiring
   user input before requesting approval.
-- Keep decisions, assumptions, and unresolved questions distinct; omit empty question sections.
+- Keep decisions, assumptions, and unresolved questions distinct: decisions are
+  agreed choices, assumptions are unavoidable external premises, and open questions
+  are unresolved choices or information gaps. Omit empty sections.
 - Saving or approving a document does not establish implementation or validation of its contents.
 - When reporting work status, distinguish proposed (intended work), implemented
   (code evidence at an identified revision or working-tree state), validated

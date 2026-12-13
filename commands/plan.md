@@ -18,7 +18,7 @@ User provides a goal, problem, or path to research or requirements.
 - Coverage — map every in-scope requirement and research gap to a phase outcome using source links, requirement IDs, or brief labels for inline input; otherwise propose its deferral with a reason in Deferred. Research findings outside the agreed scope do not automatically become obligations.
 - Small changes — a separate requirements file is optional; when absent, capture necessary obligations and constraints briefly in the plan's Requirements section
 - References — include relevant existing research and requirements in the plan's References line, with requirement IDs where applicable; link sections instead of repeating them. Use relative paths from the saved plan and verify targets; omit absent sources without requiring new documents.
-- Document state — keep assumptions separate from agreed outcomes; approval or saving the plan does not mean its phases are implemented or validated
+- Document state — keep assumptions separate from agreed outcomes; ask the user to verify or clarify decision-relevant gaps; use Assumptions only for unavoidable external premises and Open questions for unresolved items the user agrees may remain open; approval or saving the plan does not mean its phases are implemented or validated
 - Work status — when reporting progress, distinguish proposed work from implemented (code evidence at a stated revision or working-tree state), validated (relevant passing checks, scope, and tested state), and merged (confirmed inclusion in a named target branch). Cite evidence beside each claim; mark unsupported claims unverified. Merge evidence does not establish validation.
 - Reviewability — lead with the goal and usable phase outcomes; give a brief reason for their order. Keep context needed to understand the plan on its own, but link detailed evidence and requirements. Preserve deferrals, risks, and uncertainty; omit repeated summaries and sections that add no decision-relevant information.
 - Readability — one idea per paragraph or bullet; context before dependent detail. Use headings for distinct concerns, numbered steps for sequences, and tables for comparable entries. Split dense bullets and table cells too; length targets must not remove necessary context.
@@ -76,9 +76,9 @@ Question 1 of N: {concrete unresolved question ending in ?}
 
 - {source gap or requirement reference} — {reason for proposed or previously agreed deferral}
 
-## Assumptions
+## Assumptions (only when needed)
 
-- {unverified premise affecting scope or sequencing}
+- {consequential external premise affecting scope or sequencing that cannot reasonably be verified yet}
 
 ## Next
 
