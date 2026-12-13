@@ -31,6 +31,20 @@ Apply these standards when writing or editing code; do not use them to expand th
 9. **Prefer library constants** — before hardcoding values (enums, formats, limits,
    well-known strings), check stdlib and existing deps for exported vars/constants.
 
+**SOLID design**
+
+- **Single Responsibility** — give each function, type, or module one clear
+  responsibility and one primary reason to change.
+- **Open/Closed** — extend stable behavior through composition, interfaces, or
+  other existing extension points instead of modifying it unnecessarily.
+- **Liskov Substitution** — implementations must honor the behavioral contract of
+  the abstraction they implement; do not weaken guarantees or add surprising
+  restrictions.
+- **Interface Segregation** — prefer small, consumer-focused interfaces over broad
+  interfaces that force callers to depend on unused methods.
+- **Dependency Inversion** — keep high-level logic dependent on stable abstractions;
+  inject concrete dependencies at composition or infrastructure boundaries.
+
 **Naming & comments**
 
 - **Names** — intent-driven and self-explanatory for functions, vars, and types;
