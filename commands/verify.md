@@ -14,6 +14,8 @@ Derive what was claimed complete and success criteria from the source above, ref
 
 **Rules**
 
+- Apply the repository's coding and test conventions when judging implementation quality, including minimal changes, existing abstractions, meaningful tests, and stable contract assertions.
+- For tests, check that coverage targets project-owned behavior, cases are non-redundant, assertions verify stable contracts, and Go outer test names follow `Test` plus PascalCase of the symbol under test.
 - Ask only if scope is unclear
 - Read and inspect as needed — no writes, no git mutations
 - Skeptical — require evidence from commands and files; do not trust completion claims or prior validation summaries

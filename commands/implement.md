@@ -13,6 +13,18 @@ Read referenced docs from the repo; treat as the spec.
 
 **Rules**
 
+- Apply minimal-change, single-responsibility, readable design; preserve existing abstractions and conventions.
+- Extend stable behavior through composition and existing extension points; keep high-level logic dependent on stable abstractions rather than concrete infrastructure details.
+- Keep implementations substitutable, interfaces small and consumer-focused, and dependencies minimal.
+- Keep public APIs minimal; keep implementation details private, define helpers near their use, and preserve clear package/module boundaries.
+- Avoid duplication when sharing represents the same concept; keep single-use logic local unless extraction clearly improves readability.
+- Prefer existing standard-library, repository, and dependency utilities and constants over new duplication or hardcoded values.
+- Use intent-driven names, comments only for non-obvious intent, and document public APIs according to repository conventions.
+- When adding files, extend an existing file for a small helper; add a file only for a cohesive concern or when local conventions support it.
+- When changing tests, add only coverage for a distinct behavior, edge case, or regression; keep tests direct and assert stable contracts.
+- Use the simplest test structure; prefer observable behavior over implementation details, fail fast on invalid setup, and avoid duplicate cases.
+- For Go tests, name outer tests `Test` plus the PascalCase symbol under test, without underscores.
+- Run the configured formatter, linter, and tests for the touched scope; do not claim completion when required validation is unrun.
 - Treat the supplied task/design as implementation-ready. Resolve ordinary details from linked docs, repository conventions, and available sibling checkouts or pinned dependencies; make a reasonable implementation choice and proceed. Ask only when a concrete blocker prevents compliant implementation, or when alternatives would materially change behavior or require authorization.
 - Read the selected task, linked design sections, matching implementation companion, and referenced shared constraints in `implementation/README.md`. Resolve task links across sibling `tasks/` and `implementation/` folders, preserving legacy layouts.
 - Load only relevant sections. Companions are optional when the supplied spec is sufficient; `implementation/history.md` is archival evidence, not current guidance.

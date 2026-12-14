@@ -4,6 +4,9 @@ Review only — flag test cases that duplicate both the code branch and runtime 
 
 **Rules**
 
+- Review project-owned behavior only; skip framework or third-party behavior.
+- Prefer one clear behavior per test, the simplest suitable structure, stable contract assertions, and intent-based names; do not prefix variables with `test`.
+- For Go tests, require outer names in the form `Test` plus PascalCase of the symbol under test, without underscores.
 - Read the test and the code under test — no writes, no git mutations
 - For each test case, identify: (1) the code branch it exercises, (2) the runtime concern it validates (e.g. nil safety, type assertion, default behavior, error path)
 - A case is unique if it covers a distinct branch OR a distinct runtime concern — it need not cover both

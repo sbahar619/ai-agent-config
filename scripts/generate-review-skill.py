@@ -10,6 +10,7 @@ import sys
 
 COMMANDS = (
     "review-clarity",
+    "review-code-standards",
     "review-duplication",
     "review-hardcoding",
     "review-redundancy",

@@ -13,6 +13,7 @@ Optional: issue or ticket id (e.g. `LIN-123`, `#42`).
 
 **Rules**
 
+- Do not create, amend, push, or update a pull request unless the user explicitly asks.
 - If neither a goal nor a diff is available, ask for a one-line description of the work
 - Infer primary intent and pick one Conventional Commit–aligned prefix: `feat`, `fix`, `refactor`, `test`, `docs`, `chore`, `ci`, `build`, `perf`, `revert`
 - Slug: lowercase kebab-case; 2–5 words; outcome or area, not file or symbol names

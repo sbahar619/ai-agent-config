@@ -4,6 +4,8 @@ Review changes only — identify meaningful gaps in test coverage and recommend 
 
 **Rules**
 
+- Recommend tests only for distinct project-owned behavior, edge cases, or regressions; do not test standard-library, framework, or third-party behavior.
+- Prefer minimal direct tests with stable contract assertions and the simplest suitable structure; avoid redundant cases and assertions.
 - Ask at most 1 question if the change scope is unclear — do not proceed blindly
 - Read the changed code and relevant existing tests; inspect nearby callers or contracts when needed
 - Compare each changed behavior, branch, error path, and boundary condition with existing test coverage

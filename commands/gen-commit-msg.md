@@ -13,6 +13,7 @@ Optional user notes: purpose, issue link, risks, follow-ups.
 
 **Rules**
 
+- Do not amend, push, or create/update a pull request unless the user explicitly asks.
 - If no diff is available, ask for a paste or switch to Agent mode to read it
 - Inspect staged changes and infer: primary intent, impacted area (optional scope), user-visible impact, why needed, test updates
 - Produce the most concise subject that uniquely describes the change; add a body only when it improves clarity
