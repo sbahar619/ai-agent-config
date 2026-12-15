@@ -204,7 +204,7 @@ Each section below applies only to its named review, implementation, or verifica
 
 ### implement
 
-<!-- Source: commands/implement.md; sha256: 3e02a164322399df6549c3d560e1acfb69cfeb3984a1ab0001199911e81ff615 -->
+<!-- Source: commands/implement.md; sha256: 421a7ecb51ff65286adf9bc5c45b107f90a82829bca3d36519b43b6e544286cb -->
 
 - Apply minimal-change, single-responsibility, readable design; preserve existing abstractions and conventions.
 - Extend stable behavior through composition and existing extension points; keep high-level logic dependent on stable abstractions rather than concrete infrastructure details.
@@ -219,7 +219,7 @@ Each section below applies only to its named review, implementation, or verifica
 - For Go tests, name outer tests `Test` plus the PascalCase symbol under test, without underscores.
 - Run the configured formatter, linter, and tests for the touched scope; do not claim completion when required validation is unrun.
 - Treat the supplied task/design as implementation-ready. Resolve ordinary details from linked docs, repository conventions, and available sibling checkouts or pinned dependencies; make a reasonable implementation choice and proceed. Ask only when a concrete blocker prevents compliant implementation, or when alternatives would materially change behavior or require authorization.
-- Read the selected task, linked design sections, matching implementation companion, and referenced shared constraints in `implementation/README.md`. Resolve task links across sibling `tasks/` and `implementation/` folders, preserving legacy layouts.
+- Read the selected task, linked design sections, and matching implementation companion when supplied. Resolve task links across sibling `tasks/` and `implementation/` folders, preserving legacy layouts.
 - Load only relevant sections. Companions are optional when the supplied spec is sufficient; `implementation/history.md` is archival evidence, not current guidance.
 - Document conflicts — stop and surface conflicts between task criteria, design contracts, and implementation notes; notes must not silently override agreed behavior or reopen historical work
 - Work only within the supplied spec, except for environment repairs needed to implement or validate it. Stop and explain if the spec is insufficient.

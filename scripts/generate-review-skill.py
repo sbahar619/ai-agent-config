@@ -67,7 +67,7 @@ def render_command(path):
     # Fail on a changed structure instead of silently losing review criteria.
     sections = re.split(r"(?m)^(\*\*(?:Input|Rules|Gates|Output)[^\n]*\*\*[^\n]*)$", body)
     headings = sections[1::2]
-    expected = ["Input", "Rules", "Gates", "Output"] if path.stem in ("review-test-cases", "implement") else ["Input", "Rules", "Output"]
+    expected = ["Input", "Rules", "Gates", "Output"] if path.stem == "review-test-cases" else ["Input", "Rules", "Output"]
     names = [re.match(r"\*\*(Input|Rules|Gates|Output)", heading).group(1) for heading in headings]
     # The test review has two output formats.
     if path.stem == "review-test-cases":

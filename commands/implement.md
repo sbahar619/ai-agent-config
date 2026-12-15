@@ -38,25 +38,14 @@ Read referenced docs from the repo; treat as the spec.
 - Must not — modify architecture or plan docs, or work outside the stated spec except for necessary environment repairs.
 - Before replying: use `Implemented` only when the requested scope is complete and required validation has run; disclose any decision-changing failure or limitation.
 
-**Gates**
-
-One gate only.
-
-| Step | Prompt                           | n                        |
-|------|----------------------------------|--------------------------|
-| Done | Happy with implementation? (y/n) | Fix per feedback; re-ask |
-
 **Output**
 
 ```text
 <Implemented | Blocked>: <plain-language outcome.>
 <Material remaining work or decision-changing validation limit, if any.>
-
-Happy with implementation? (y/n)
 ```
 
 - Default to 2–4 short sentences, usually under 60 words; no headings, nested lists, or repeated explanation of the original problem
 - Use `Blocked` only after reasonable environment recovery is exhausted and identify the exact external blocker. Never stop at a partial implementation because of a recoverable setup failure.
 - Omit routine passing-check summaries; provide check details when requested. Report failed, blocked, or unrun checks when they affect completion or the next step; never imply unverified success
 - Follow-ups answer the latest request directly; provide explanations or check details when requested, without repeating the completion report
-- Use the existing Done gate; do not add a separate explanation question
