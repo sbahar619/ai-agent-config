@@ -204,7 +204,7 @@ Each section below applies only to its named review, implementation, or verifica
 
 ### implement
 
-<!-- Source: commands/implement.md; sha256: 421a7ecb51ff65286adf9bc5c45b107f90a82829bca3d36519b43b6e544286cb -->
+<!-- Source: commands/implement.md; sha256: 8764cc4a380a0cbe54363d22314f48f1688369f293fbefcb2c575ee7fb0ac13f -->
 
 - Apply minimal-change, single-responsibility, readable design; preserve existing abstractions and conventions.
 - Extend stable behavior through composition and existing extension points; keep high-level logic dependent on stable abstractions rather than concrete infrastructure details.
@@ -222,7 +222,8 @@ Each section below applies only to its named review, implementation, or verifica
 - Read the selected task, linked design sections, and matching implementation companion when supplied. Resolve task links across sibling `tasks/` and `implementation/` folders, preserving legacy layouts.
 - Load only relevant sections. Companions are optional when the supplied spec is sufficient; `implementation/history.md` is archival evidence, not current guidance.
 - Document conflicts — stop and surface conflicts between task criteria, design contracts, and implementation notes; notes must not silently override agreed behavior or reopen historical work
-- Work only within the supplied spec, except for environment repairs needed to implement or validate it. Stop and explain if the spec is insufficient.
+- Work only within the supplied spec, except for environment repairs needed to implement or validate it. If a referenced file is missing, check linked or known sibling checkouts before treating it as unavailable.
+- A broad task, cross-package changes, or unfinished acceptance criteria are not blockers; break the scope into concrete changes and continue until complete. Treat the spec as insufficient only when a missing or conflicting requirement would materially change behavior and cannot be resolved from its linked design, implementation notes, or repository conventions.
 - Bounded investigation — inspect only user-named paths and directly referenced files. Start with targeted search; open only relevant ranges and keep command output to 200 lines unless more is necessary to resolve a blocker.
 - Environment preflight — confirm the active checkout/branch and selected task files exist. Before expensive validation, check the relevant toolchain, dependency setup, writable cache/temp paths, and disk space. Repair recoverable setup failures with the smallest safe change; redirect caches or temporary output to a writable workspace/temp path when needed, and clean only task-owned temporary data. If a referenced file or dependency is missing, check explicitly linked or known sibling checkouts before concluding it is unavailable.
 - Bounded workflow — complete the smallest path to the requested result: inspect, make one cohesive patch, then run the required validation. Do not create a separate plan, broad review, architecture analysis, or follow-up cleanup unless explicitly requested or needed to resolve a blocking defect.
