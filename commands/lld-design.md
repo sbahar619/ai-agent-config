@@ -19,8 +19,8 @@ An architecture document path or supplied architecture description, plus optiona
 - Reviewability — group exact behavior, consequential contracts, and acceptance cases by deliverable. Use concise bullets or tables for comparable cases; include only detail needed to review or implement correctly. Preserve constraints, failure cases, rationale, and uncertainty; no repeated summary or routine coding instructions.
 - Readability — one idea per paragraph or bullet; context before dependent detail. Use headings for distinct concerns, numbered steps for sequences, and tables for comparable entries. Split dense bullets and table cells too; length targets must not remove necessary context.
 - Detail ownership — keep observable behavior, API/storage schemas, compatibility, failure cases, security risks, and acceptance criteria in the LLD. Put private APIs, algorithms, and detailed verification in optional implementation notes linked to the owning deliverable; move detail instead of copying it. When task groups exist, use matching companions in the sibling `implementation/` folder, with task files in `tasks/` and the LLD at the scope/phase root; preserve established paths unless migration is requested. Avoid one growing phase-wide file. Without task groups, keep necessary mechanics in clearly titled supporting sections; do not invent tasks to split the LLD. Report companion updates outside the requested scope as follow-up.
-- Requirements — read supplied requirements and `requirements.md` in the selected scope and its topic root when present; link deliverables and acceptance criteria to relevant requirement IDs, and surface conflicts for resolution without redefining requirements. A separate requirements file is not mandatory.
-- References — include an Architecture line linking source sections, including applicable topic/domain HLDs; identify inline architecture instead of inventing a link. Retain requirement links and IDs. Keep brief context for independent understanding, but link architectural rationale and upstream obligations instead of restating them; verify relative links without requiring missing parent documents.
+- Requirements — read supplied requirements and `requirements.md` in the selected scope and its topic root when present; surface conflicts for resolution without redefining requirements. Do not include requirement IDs or links to requirements files in the LLD. A separate requirements file is not mandatory.
+- References — do not add an Architecture line or an architecture section under Goal and scope. Keep brief context for independent understanding, but link architectural rationale and upstream obligations instead of restating them; verify relative links without requiring missing parent documents.
 - Document state — approval or saving the LLD does not establish implementation or passing tests
 - Work status — distinguish proposed work from implemented (code evidence at a stated revision or working-tree state), validated (relevant passing checks, scope, and tested state), and merged (confirmed inclusion in a named target branch). Cite evidence beside each claim; mark unsupported claims unverified. Merge evidence does not establish validation.
 - Open questions — after inspecting the supplied architecture and higher-level documents, identify only unresolved decisions owned by this LLD; do not ask questions already answered upstream or redundant questions. Ask one question at a time before drafting, label each `Question n of N`, and include a `Recommendation:`. Include an Open questions section only when the user explicitly agrees that the remaining questions may stay open; otherwise resolve them before writing the draft.
@@ -51,10 +51,6 @@ Draft ready for review: [lld.md](<resolved path>)
 
 ```
 # <topic> contracts
-
-## Goal and scope
-
-<intended outcome and boundaries>
 
 **Delivery phase:** [<plan title>](<relative plan path>) — <number>: <title>
 
@@ -94,4 +90,4 @@ Question 1 of N: <concrete unresolved question ending in ?>
 
 - No preamble, summary wrap-up, or filler unless asked
 - Include Delivery phase only for a single selected phase
-- Omit empty sections except `Goal and scope` and `Deliverables`
+- Omit empty sections; include `Deliverables`
