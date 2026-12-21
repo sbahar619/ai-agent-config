@@ -11,7 +11,7 @@ A plan or task-file path with optional domain/phase filter, or an inline plan or
 - Ask one question at most when scope or ordering is unclear; resolve decision-dependent questions before approval.
 - Inspect relevant code, callers, and documents. Resolve the requested topic/domain/phase from paths and references; inventory matching `requirements.md`, `plan.md`, `hld.md`, `lld.md`, task files, implementation companions, applicable ancestors, and links. Read artifacts by stated scope and phase, not filename; report ambiguity or incomplete discovery.
 - Each task delivers one small, complete, independently reviewable behavior. Keep its callers, registration, configuration, integration, and appropriate tests together; do not leave that behavior broken for a later task. Uniform mechanical changes may be one task. Do not assign the same symbol in a file to two tasks in one batch.
-- Order by dependency. A prerequisite states its immediate result and any benefit left to later tasks. Split only when each task remains coherent and verifiable after declared dependencies; do not split tests or wiring away from their behavior.
+- Order tasks by dependency. A prerequisite states its immediate result and any benefit left to later tasks. Split only when each task remains coherent and verifiable; do not split tests or wiring away from their behavior. Express sequencing through task order and self-contained Problem and Outcome text; do not add a `**Depends on:**` field.
 - Default to one task file. Add a file only for distinct delivery outcomes, not arbitrary task counts. Update the matching batch instead of duplicating it. Preserve task IDs, status, dependencies, and incoming links when splitting; grouping never creates a phase or batch.
 - For new work, write task files directly in `<scope-dir>` (or its selected `phase-N` directory): `tasks.md`, `tasks-02.md`, or ordered descriptive names such as `01-policy-engine-tasks.md`. Do not create a `tasks/` folder. Preserve existing paths unless a move is requested. Put optional detailed companions in the sibling `implementation/` directory.
 - Create one companion per task file only when private mechanics or detailed verification would obscure task review. Keep task problem, outcome, and completion criteria in the task file; keep contracts and risks in the LLD; keep private APIs, algorithms, and detailed checks in the companion under matching task IDs. Use `implementation/README.md` only for reused constraints and `implementation/history.md` only for superseded guidance.
@@ -63,6 +63,7 @@ Draft ready for review: [<task filename>](<resolved path>)
 ```
 
 - Include Delivery phase only for a selected phase; omit empty fields.
+- Do not include a `**Depends on:**` field; express prerequisites through task order and Problem or Outcome text.
 - Continue the established task-ID scheme across the selected scope; never renumber or reuse retired IDs. Use cross-file links rather than bare IDs.
 - `Details` is an optional verified link. Do not duplicate linked contracts or criteria. Write Problem and Outcome in one sentence where practical.
 
